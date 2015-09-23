@@ -22,8 +22,8 @@ SeaGridAdapter - Allows chance in the sea grid view<br/>
 SeaGrid - The SeaGrid is a grid upon which the ships are deploed<br/>
 ResultOfAttack - The result of attack<br/>
 Player - PLayer attributers stored such as _PlayerGrid and can see an _EnemyGrid, it can check if if all ships are deployed<br/>
-Direction - The directed the ship can be oriented<b>
-BattleShipsGame - Control big part of the game, it adds two player, and ensures both player ships are deployed before starting<b>
+Direction - The directed the ship can be oriented<br/>
+BattleShipsGame - Control big part of the game, it adds two player, and ensures both player ships are deployed before starting<br/>
 AttackResult - give the result after a shot has been made<br/>
 AIPlayer - is ia type of player, can readomly deploy ships, it also has the functgionailtiy to generate coords.
 AIOption  - Different levels of the AI<br/>
