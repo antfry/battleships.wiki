@@ -1,6 +1,9 @@
 Files
 ------
 
+<b>Root</b>
+
+
 GameLogic - Main<br/>
 GameController -  This file is reponsible for controlling the game, managing inputs, and displaying current state<br/>
 GameState - This file is used to control the action and view displayed to the user.<br/>
@@ -12,7 +15,7 @@ HighScoreController - Controls displaying and collection of high score data<br/>
 DiscoveryController - Handles inputs during discovery phase of the game<br/>
 DeploymentController - Handles the players actions during deployment phase<br/>
 
--- Model<p>
+<b>-- Model --</b>
 
 Title - Title know its location on the grid, if it is a ship and if it has been shot before<br/>
 TitleView - Values that are visable for a given title<br/>
